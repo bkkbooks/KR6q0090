@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6q0090/T/v1
+canonical_location: https://kanripo.org/bkk/KR6q0090/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 永嘉證道歌
+  identifiers:
+    krp: KR6q0090
+    cbeta: T48n2014
+    cbeta_old_id: T48n2014
+    authorityid: CA0003798
+    json_key: T2014
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T48/T48n2014.xml
+    old_id: T48n2014
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0090_000-T.yaml, hash: 'sha256:590ab8f8ef4b8aeeb64ebdaeeb68d8e25403bf00abecc56cfcfe84a57b15c738'}
+  - {seq: 1, filename: KR6q0090_001-T.yaml, hash: 'sha256:3e48f729e47cac808ca2fd336696adce7675809c1a3bcced27836081a1ae88da'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0090_000-T.markers.yaml, hash: 'sha256:95cfae3ee225045d5769d01eb95336e791141285415a07ee58ad078c93630a90'}
+  - {seq: 1, role: markers, filename: assets/KR6q0090_001-T.markers.yaml, hash: 'sha256:44503ceb45e8dc2236ad703fa4da8b1b4a840369c56fe1ce35efa299a650ad8a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0090_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2164
+  label: 永嘉證道歌
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0090_T_001-mulu-1
+    span:
+    - body
+    - 1821
+    - 1821
+  label: 無相大師行狀
+  type: mulu
+  level: 1
+hash: sha256:abdcd2eedd079dad034ec0874fe5757d059eb47f732ab98e727be4e782294da6
