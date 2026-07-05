@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0090_000.yaml, hash: 'sha256:590ab8f8ef4b8aeeb64ebdaeeb68d8e25403bf00abecc56cfcfe84a57b15c738'}
-  - {seq: 1, filename: KR6q0090_001.yaml, hash: 'sha256:13099479349a50f6525709cb4a4a7703eb64684b8f73fc09f14ee0634617b570'}
+  - {seq: 1, filename: KR6q0090_001.yaml, hash: 'sha256:3e48f729e47cac808ca2fd336696adce7675809c1a3bcced27836081a1ae88da'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6q0090_001.markers.yaml, hash: 'sha256:5d4e07d9bdc7151587b34e666f7cf63fcd6b991e7d1424ff3437bbdfb84eb65b'}
+  - {seq: 0, role: markers, filename: assets/KR6q0090_000.markers.yaml, hash: 'sha256:af3b9d54babcf437acc80fde194cfad007805407074ab81d8f67a179ec8aa739'}
+  - {seq: 1, role: markers, filename: assets/KR6q0090_001.markers.yaml, hash: 'sha256:645ea42d31cad291ee95347ad13c62777cf207623be158a4ab74bfa48749d8a7'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,7 +50,4 @@ table_of_contents:
   label: 無相大師行狀
   type: mulu
   level: 1
-hash: sha256:694684f635eae662da24708625b3938cac6880535590bd0a30c4fa1c46cbfe76
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e02f4c738e4fb4ed2400f103e29856013ba7f01f7f04f4cdf1e61f80ed69e1e3
